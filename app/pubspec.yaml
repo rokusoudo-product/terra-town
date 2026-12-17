@@ -58,7 +58,7 @@ dependencies:
   # `core`（純粋 Dart・GPS_ARCHITECTURE 準拠）はこの依存を持たない。
   # `location`（GPS/地図SDK層）にも置かず、UI 層の関心事として `app` に閉じる
   # （Pigeon の位置記録開始/停止 API 自体は既存の `terra_town_location` 経由のまま）。
-  permission_handler: ^13.0.2
+  permission_handler: ^13.1.1
 
 dev_dependencies:
   flutter_test:
